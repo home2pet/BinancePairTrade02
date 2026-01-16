@@ -1,0 +1,36 @@
+andriy@MacBook-Air-Andrij ~ % cd /Users/andriy/Desktop/ASTER0
+andriy@MacBook-Air-Andrij ASTER0 % python main.py
+
+
+
+
+Команда для запуска обоих ботов:
+cd /Users/andriy/Desktop/ASTER0 && nohup python3 main.py > /tmp/main_bot.log 2>&1 & nohup python3 optimizer_daemon.py > /tmp/optimizer_daemon.log 2>&1 & sleep 3 && echo "✅ Оба бота запущены" && echo "Main bot PID: $(pgrep -f 'python3 main.py' | head -1)" && echo "Optimizer daemon PID: $(pgrep -f 'python3 optimizer_daemon.py' | head -1)"
+Проверка статуса:
+ps aux | grep -E "python.*(main|optimizer)" | grep -v grep
+Просмотр логов:
+ma
+tail -f /tmp/main_bot.logtail -f /tmp/optimizer_daemon.log
+Остановка:
+l -9 -f "python.*main.py\|python.*optimizer_daemon.py"
+pkill -9 -f "python.*main.py\|python.*optimizer_daemon.py"
+
+апуск ботов
+Main bot:
+cd /Users/andriy/Desktop/ASTER0 && nohup python3 main.py > /tmp/main_bot.log 2>&1 &
+Optimizer daemon:
+cd /Users/andriy/Desktop/ASTER0 && nohup python3 optimizer_daemon.py > /tmp/optimizer_daemon.log 2>&1 &
+Проверка статуса
+Проверить процессы:
+ps aux | grep -E "python.*(main|optimizer)" | grep -v grep
+Проверить логи:
+# Main bottail -f /tmp/main_bot.log# Optimizer daemontail -f /tmp/optimizer_daemon.log
+Остановка
+Остановить оба:
+pkill -9 -f "python.*main.py\|python.*optimizer_daemon.py"
+Остановить только main:
+pkill -9 -f "python.*main.py"
+Остановить только optimizer:
+pkill -9 -f "python.*optimizer_daemon.py"
+Одна команда для запуска обоих
+cd /Users/andriy/Desktop/ASTER0 && nohup python3 main.py > /tmp/main_bot.log 2>&1 & nohup python3 optimizer_daemon.py > /tmp/optimizer_daemon.log 2>&1 & sleep 3 && echo "✅ Оба бота запущены"

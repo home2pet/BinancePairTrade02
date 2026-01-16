@@ -1,0 +1,31 @@
+[Unit]
+Description=Aster LP Hedging Bot
+After=network.target
+
+[Service]
+Type=simple
+User=bot
+WorkingDirectory=/Users/andriy/Desktop/ASTER0
+ExecStart=/usr/bin/python3 main.py
+Restart=always
+RestartSec=10
+StandardOutput=append:/var/log/aster-bot/stdout.log
+StandardError=append:/var/log/aster-bot/stderr.log
+
+# Resource limits
+MemoryLimit=2G
+CPUQuota=50%
+
+# Restart policy
+StartLimitInterval=200
+StartLimitBurst=5
+
+# Environment variables (load from my.env)
+EnvironmentFile=/Users/andriy/Desktop/ASTER0/my.env
+
+[Install]
+WantedBy=multi-user.target
+
+
+
+

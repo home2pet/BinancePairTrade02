@@ -1,0 +1,30 @@
+{
+  "scan_date": "2025-12-28T02:27:28.092099",
+  "min_apr_monthly_pct": 3.0,
+  "capital_usd": 1000.0,
+  "total_pools": 1,
+  "pools": [
+    {
+      "pool_name": "ASTER/USDT",
+      "pool_address": "0xaeaD6bd31dd66Eb3A6216aAF271D0E661585b0b1",
+      "token0": "ASTER",
+      "token1": "USDT",
+      "fee_tier": 500,
+      "tvl_usd": 1500000.0,
+      "volume_24h_usd": 3580000.0,
+      "fees_24h_usd": 1790.0,
+      "current_price": 0.72203,
+      "apr_annual": 43.556666666666665,
+      "apr_monthly": 3.629722222222222,
+      "has_hyperliquid_perp": true,
+      "hyperliquid_coin_name": "ASTER",
+      "projected_monthly_return_pct": 0.9856166666666669,
+      "projected_monthly_fees": 23.956166666666668,
+      "rebalance_cost_per_month": 10.799999999999999,
+      "il_cost_per_month": 3.3000000000000003,
+      "total_costs_per_month": 14.1,
+      "net_profit_per_month": 9.856166666666669,
+      "net_profit_pct": 0.9856166666666669
+    }
+  ]
+}

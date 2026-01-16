@@ -1,0 +1,13 @@
+[
+  {
+    "pool_name": "ASTER/USDT",
+    "pool_address": "0xaeaD6bd31dd66Eb3A6216aAF271D0E661585b0b1",
+    "token0": "ASTER",
+    "token1": "USDT",
+    "fee_tier": 500,
+    "tvl_usd": 1500000.0,
+    "volume_24h_usd": 3580000.0,
+    "fees_24h_usd": 1790.0,
+    "current_price": 0.72203
+  }
+]
